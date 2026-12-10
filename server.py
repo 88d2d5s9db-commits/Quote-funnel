@@ -4,7 +4,7 @@ from email.message import EmailMessage
 from flask import Flask, request, jsonify, send_from_directory
 
 # ================ SETTINGS (edit these) ================
-BUSINESS_NAME  = "Gray Exteriors.Ltd"
+BUSINESS_NAME  = "Grayex"
 YOUR_EMAIL     = "gbj2182@gmail.com"       # where leads get sent
 GMAIL_APP_PASS = "kgsw qlst fgsh zilf" # 16-char Gmail app password
 YOUR_PHONE     = "403 479 4305"        # shown in emails
